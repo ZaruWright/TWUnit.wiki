@@ -1,18 +1,18 @@
 # TWUnit 
 Version TWUnit 1.0.0
 
-TWUnit is a tool that allow you test your Javascript code with assets.
+TWUnit is a tool that allows you test your Javascript code with assets.
 You can test a boolean option and shows in your html code differents
 messages depends on the results of the asserts.
 
 TWUnit also allows you to create modules to group your test and with this
-form do the work more easy and nice to see.
+form do the work easier and nice to see.
 
 ## Usage
-To can use this tool you have to include a element `<div id='twunit'> </div>` in your html body. Also requires
+For using this tool you have to include an element `<div id='twunit'> </div>` in your html body. Also requires
 jquery.
 
-The first that there is to know is about the two kinds of list in TWUnit. The first is called "void module", I named it just like that because only have assets and no have name. The another case is the module list, it is characterized by have a list of assert for each module that you have. If you don't understand the explanation, doesn't matter, I'm going to do an example now.
+The first thing we have to know is about the two kinds of list in TWUnit. The first is called "void module", I named it just like that because only have assets and no have name. The another case is the module list, it is characterized by have a list of assert for each module that you have. If you don't understand the explanation, doesn't matter, I'm going to do an example now.
 
 Now we are going to create a little example to see how works TWUnit.
 
